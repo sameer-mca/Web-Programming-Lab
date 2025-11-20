@@ -1,0 +1,23 @@
+<html>
+<head>
+	<title>Candle light | Blow</title>
+</head>
+<body>
+	<h1>Candle Light & Blow</h1>
+	<button id ="onbtn">light</button>
+	<button id ="offbtn">Blow</button>
+	<br>
+	<img id="light" src="./images/candleoff.jpg" alt="candle off">
+	<script>
+		document.getElementById('onbtn').addEventListener('click',function()
+		{
+			document.getElementById('light').src = "./images/candleon.jpg";
+		});
+		document.getElementById('offbtn').addEventListener('click',function()
+		{
+			document.getElementById('light').src = "./images/candleoff.jpg";
+		});
+		
+	</script> 				
+</body>
+</html>

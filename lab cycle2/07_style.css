@@ -1,0 +1,18 @@
+*{
+	background-color:lightgreen
+}
+p{
+	text-align:center;	
+	color:green;
+}
+#para1{
+	color:yellow;
+	
+}
+.para2{
+	color:brown;
+}
+p:hover{
+	color:black;
+}
+

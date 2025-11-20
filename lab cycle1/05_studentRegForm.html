@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FORM</title>
+</head>
+<body>
+    <h3 align="center"><b>STUDENT REGISTRATION FORM</b></h3>
+    <center>
+    <form action="#" method="post">
+        <table style="border: 1px solid #000; border-collapse: separate; border-spacing: 1; width: 60%;">
+            <!-- First Name -->
+            <tr>
+                <th style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <label for="first_name">FIRST NAME</label>
+                </th>
+                <td style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <input type="text" id="first_name" name="first_name" maxlength="30" required>
+                    (max 30 characters)
+                </td>
+            </tr>
+            
+            <!-- Last Name -->
+            <tr>
+                <th style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <label for="last_name">LAST NAME</label>
+                </th>
+                <td style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <input type="text" id="last_name" name="last_name" maxlength="30" required>
+                    (max 30 characters)
+                </td>
+            </tr>
+            
+            <!-- DOB -->
+            <tr>
+                <th style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <label for="dob">DATE OF BIRTH</label>
+                </th>
+                <td style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <input type="date" id="dob" name="dob" required>
+                </td>
+            </tr>
+            
+            <!-- Email -->
+            <tr>
+                <th style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <label for="email">EMAIL ID</label>
+                </th>
+                <td style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <input type="email" id="email" name="email" required>
+                </td>
+            </tr>
+
+            <!-- Mobile -->
+            <tr>
+                <th style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <label for="mobile_no">MOBILE NUMBER</label>
+                </th>
+                <td style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <input type="tel" id="mobile_no" name="mobile_no" maxlength="10" pattern="\d{10}" required>
+                    (10 digit number)
+                </td>
+            </tr>
+
+            <!-- Gender -->
+            <tr>
+                <th style="border: 1px solid #000; padding: 8px; text-align: left;">GENDER</th>
+                <td style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <input type="radio" id="male" name="gender" value="Male" required>
+                    <label for="male">Male</label>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <input type="radio" id="female" name="gender" value="Female" required>
+                    <label for="female">Female</label>
+                </td>
+            </tr>
+
+            <!-- Address -->
+            <tr>
+                <th style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <label for="address">ADDRESS</label>
+                </th>
+                <td style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <textarea id="address" name="address" rows="4" cols="50" required></textarea>
+                </td>
+            </tr>
+
+            <!-- City -->
+            <tr>
+                <th style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <label for="city">CITY</label>
+                </th>
+                <td style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <input type="text" id="city" name="city" maxlength="30" required>
+                    (max 30 characters)
+                </td>
+            </tr>
+
+            <!-- PIN -->
+            <tr>
+                <th style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <label for="pin">PIN CODE</label>
+                </th>
+                <td style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <input type="text" id="pin" name="pin" maxlength="6" required>
+                    (max 6 characters)
+                </td>
+            </tr>
+
+            <!-- State -->
+            <tr>
+                <th style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <label for="state">STATE</label>
+                </th>
+                <td style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <input type="text" id="state" name="state" maxlength="30" required>
+                    (max 30 characters)
+                </td>
+            </tr>
+
+            <!-- Country -->
+            <tr>
+                <th style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <label for="country">COUNTRY</label>
+                </th>
+                <td style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <select id="country" name="country">
+                        <option value="India">India</option>
+                        <option value="USA">United States</option>
+                        <option value="UK">United Kingdom</option>
+                        <option value="Australia">Australia</option>
+                        <option value="Germany">Germany</option>
+                    </select>
+                </td>
+            </tr>
+
+            <!-- Hobbies -->
+            <tr>
+                <th style="border: 1px solid #000; padding: 8px; text-align: left;">HOBBIES</th>
+                <td style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <label><input type="checkbox" name="hobbies" value="Drawing"> Drawing</label>&nbsp;&nbsp;
+                    <label><input type="checkbox" name="hobbies" value="Singing"> Singing</label>&nbsp;&nbsp;
+                    <label><input type="checkbox" name="hobbies" value="Dancing"> Dancing</label>&nbsp;&nbsp;
+                    <label><input type="checkbox" name="hobbies" value="Sketching"> Sketching</label><br><br>
+                    <label for="oth">Others:</label>
+                    <input type="text" id="oth" name="other_hobby">
+                </td>
+            </tr>
+
+            <!-- Qualification -->
+            <tr>
+                <th style="border: 1px solid #000; padding: 8px; text-align: left;">QUALIFICATION</th>
+                <td style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <table style="border-collapse: collapse; border: none;">
+                        <tr>
+                            <th>Sr No.</th>
+                            <th>Examination</th>
+                            <th>Board</th>
+                            <th>Percentage</th>
+                            <th>Year of Passing</th>
+                        </tr>
+                        <tr>
+                            <td>1</td>
+                            <td>Class X</td>
+                            <td><input type="text" name="board_x" maxlength="30"></td>
+                            <td><input type="text" name="percentage_x" maxlength="5"></td>
+                            <td><input type="text" name="year_x" maxlength="4"></td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Class XII</td>
+                            <td><input type="text" name="board_xii" maxlength="30"></td>
+                            <td><input type="text" name="percentage_xii" maxlength="5"></td>
+                            <td><input type="text" name="year_xii" maxlength="4"></td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Graduation</td>
+                            <td><input type="text" name="board_grad" maxlength="30"></td>
+                            <td><input type="text" name="percentage_grad" maxlength="5"></td>
+                            <td><input type="text" name="year_grad" maxlength="4"></td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Masters</td>
+                            <td><input type="text" name="board_mast" maxlength="30"></td>
+                            <td><input type="text" name="percentage_mast" maxlength="5"></td>
+                            <td><input type="text" name="year_mast" maxlength="4"></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+            <!-- Course Applied For -->
+            <tr>
+                <th style="border: 1px solid #000; padding: 8px; text-align: left;">COURSES APPLIED FOR</th>
+                <td style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <input type="radio" id="mca" name="course" value="MCA">
+                    <label for="mca">MCA</label>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <input type="radio" id="mt" name="course" value="M.Tech">
+                    <label for="mt">M.Tech</label>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <input type="radio" id="msc" name="course" value="M.Sc">
+                    <label for="msc">M.Sc</label>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <input type="radio" id="phd" name="course" value="Ph.D">
+                    <label for="phd">Ph.D</label>
+                </td>
+            </tr>
+
+            <!-- Password -->
+            <tr>
+                <th style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <label for="password">ENTER THE PASSWORD</label>
+                </th>
+                <td style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <input type="password" id="password" name="password" maxlength="30" required>
+                    (max 30 characters)
+                </td>
+            </tr>
+
+            <!-- Upload Photo -->
+            <tr>
+                <th style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <label for="photo">UPLOAD YOUR PHOTO</label>
+                </th>
+                <td style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <input type="file" id="photo" name="photo" accept="image/*">
+                </td>
+            </tr>
+
+            <!-- Date of TC -->
+            <tr>
+                <th style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <label for="dotc">DATE OF TC</label>
+                </th>
+                <td style="border: 1px solid #000; padding: 8px; text-align: left;">
+                    <input type="date" id="dotc" name="dotc">
+                </td>
+            </tr>
+
+            <!-- Submit & Reset -->
+            <tr>
+                <td colspan="2" style="border: 1px solid #000; padding: 8px; text-align: center;">
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+                </td>
+            </tr>
+        </table>
+    </form>
+    </center>
+</body>
+</html>
+
